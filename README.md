@@ -88,7 +88,7 @@ genre-lens/
 ├── configs/          # Experiment configuration (YAML)
 ├── data/             # Datasets (not tracked, see data/README.md)
 ├── notebooks/        # Exploration and error analysis
-├── src/genre_lens/   # Package: data, features, dsp, train, evaluate, predict
+├── src/genre_lens/   # Package: config, data, features, train, evaluate
 ├── tests/            # Unit and pipeline tests (pytest)
 ├── models/           # Trained models (not tracked by default)
 └── reports/figures/  # Plots used in this README
