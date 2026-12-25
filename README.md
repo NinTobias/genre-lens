@@ -87,7 +87,6 @@ This writes `reports/results.md` and `reports/results.csv` (scores), `reports/me
 genre-lens/
 ├── configs/          # Experiment configuration (YAML)
 ├── data/             # Datasets (not tracked, see data/README.md)
-├── notebooks/        # Exploration and error analysis
 ├── src/genre_lens/   # Package: config, data, features, train, evaluate
 ├── tests/            # Unit and pipeline tests (pytest)
 ├── models/           # Trained models (not tracked by default)
